@@ -1,0 +1,303 @@
+{
+ "struct_name": "ComplexStruct",
+ "struct_size": 240,
+ "fields": [
+  {
+   "name": "a",
+   "type": 11,
+   "offset": 0,
+   "size": 1,
+   "array_length": 0,
+   "type_name": "char",
+   "nested_fields": []
+  },
+  {
+   "name": "b",
+   "type": 2,
+   "offset": 2,
+   "size": 2,
+   "array_length": 0,
+   "type_name": "short int",
+   "nested_fields": []
+  },
+  {
+   "name": "c",
+   "type": 3,
+   "offset": 4,
+   "size": 4,
+   "array_length": 0,
+   "type_name": "int",
+   "nested_fields": []
+  },
+  {
+   "name": "d",
+   "type": 4,
+   "offset": 8,
+   "size": 8,
+   "array_length": 0,
+   "type_name": "long int",
+   "nested_fields": []
+  },
+  {
+   "name": "e",
+   "type": 9,
+   "offset": 16,
+   "size": 4,
+   "array_length": 0,
+   "type_name": "float",
+   "nested_fields": []
+  },
+  {
+   "name": "f",
+   "type": 10,
+   "offset": 24,
+   "size": 8,
+   "array_length": 0,
+   "type_name": "double",
+   "nested_fields": []
+  },
+  {
+   "name": "g",
+   "type": 15,
+   "offset": 32,
+   "size": 1,
+   "array_length": 0,
+   "type_name": "_Bool",
+   "nested_fields": []
+  },
+  {
+   "name": "str",
+   "type": 13,
+   "offset": 33,
+   "size": 50,
+   "array_length": 50,
+   "type_name": "char[50]",
+   "nested_fields": [
+    {
+     "name": "",
+     "type": 11,
+     "offset": 0,
+     "size": 1,
+     "array_length": 0,
+     "type_name": "char",
+     "nested_fields": []
+    }
+   ]
+  },
+  {
+   "name": "numbers",
+   "type": 13,
+   "offset": 84,
+   "size": 20,
+   "array_length": 5,
+   "type_name": "int[5]",
+   "nested_fields": [
+    {
+     "name": "",
+     "type": 3,
+     "offset": 0,
+     "size": 4,
+     "array_length": 0,
+     "type_name": "int",
+     "nested_fields": []
+    }
+   ]
+  },
+  {
+   "name": "team",
+   "type": 13,
+   "offset": 104,
+   "size": 96,
+   "array_length": 3,
+   "type_name": "Employee[3]",
+   "nested_fields": [
+    {
+     "name": "",
+     "type": 12,
+     "offset": 0,
+     "size": 32,
+     "array_length": 0,
+     "type_name": "Employee",
+     "nested_fields": []
+    },
+    {
+     "name": "id",
+     "type": 3,
+     "offset": 0,
+     "size": 4,
+     "array_length": 0,
+     "type_name": "int",
+     "nested_fields": []
+    },
+    {
+     "name": "name",
+     "type": 13,
+     "offset": 4,
+     "size": 20,
+     "array_length": 20,
+     "type_name": "char[20]",
+     "nested_fields": [
+      {
+       "name": "",
+       "type": 11,
+       "offset": 0,
+       "size": 1,
+       "array_length": 0,
+       "type_name": "char",
+       "nested_fields": []
+      }
+     ]
+    },
+    {
+     "name": "salary",
+     "type": 10,
+     "offset": 24,
+     "size": 8,
+     "array_length": 0,
+     "type_name": "double",
+     "nested_fields": []
+    }
+   ]
+  },
+  {
+   "name": "nested_struct",
+   "type": 13,
+   "offset": 200,
+   "size": 16,
+   "array_length": 2,
+   "type_name": "anonymousStruct[2]",
+   "nested_fields": [
+    {
+     "name": "",
+     "type": 12,
+     "offset": 0,
+     "size": 8,
+     "array_length": 0,
+     "type_name": "anonymousStruct",
+     "nested_fields": []
+    },
+    {
+     "name": "x",
+     "type": 3,
+     "offset": 0,
+     "size": 4,
+     "array_length": 0,
+     "type_name": "int",
+     "nested_fields": []
+    },
+    {
+     "name": "y",
+     "type": 11,
+     "offset": 4,
+     "size": 1,
+     "array_length": 0,
+     "type_name": "char",
+     "nested_fields": []
+    }
+   ]
+  },
+  {
+   "name": "leader",
+   "type": 14,
+   "offset": 216,
+   "size": 8,
+   "array_length": 0,
+   "type_name": "Employee *",
+   "nested_fields": [
+    {
+     "name": "id",
+     "type": 3,
+     "offset": 0,
+     "size": 4,
+     "array_length": 0,
+     "type_name": "int",
+     "nested_fields": []
+    },
+    {
+     "name": "name",
+     "type": 13,
+     "offset": 4,
+     "size": 20,
+     "array_length": 20,
+     "type_name": "char[20]",
+     "nested_fields": [
+      {
+       "name": "",
+       "type": 11,
+       "offset": 0,
+       "size": 1,
+       "array_length": 0,
+       "type_name": "char",
+       "nested_fields": []
+      }
+     ]
+    },
+    {
+     "name": "salary",
+     "type": 10,
+     "offset": 24,
+     "size": 8,
+     "array_length": 0,
+     "type_name": "double",
+     "nested_fields": []
+    }
+   ]
+  },
+  {
+   "name": "dynamicArray",
+   "type": 14,
+   "offset": 224,
+   "size": 8,
+   "array_length": 0,
+   "type_name": "int *",
+   "nested_fields": []
+  },
+  {
+   "name": "data_union",
+   "type": 16,
+   "offset": 232,
+   "size": 8,
+   "array_length": 0,
+   "type_name": "anonymous_union",
+   "nested_fields": [
+    {
+     "name": "u_int",
+     "type": 3,
+     "offset": 0,
+     "size": 4,
+     "array_length": 0,
+     "type_name": "int",
+     "nested_fields": []
+    },
+    {
+     "name": "u_double",
+     "type": 10,
+     "offset": 0,
+     "size": 8,
+     "array_length": 0,
+     "type_name": "double",
+     "nested_fields": []
+    },
+    {
+     "name": "u_str",
+     "type": 13,
+     "offset": 0,
+     "size": 8,
+     "array_length": 8,
+     "type_name": "char[8]",
+     "nested_fields": [
+      {
+       "name": "",
+       "type": 11,
+       "offset": 0,
+       "size": 1,
+       "array_length": 0,
+       "type_name": "char",
+       "nested_fields": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "resource": {
+    "max_cpu": 40,
+    "max_mem": 204800,
+    "mem_free_threshold": 153600
+  },
+  "global": {
+    "sdf_default": "/framework/etc/cpcore/dwarf_parser/sdf/prop.default",
+    "mode_file": "/framework/etc/cpcore/dwarf_parser/mode.conf"
+  }
+}

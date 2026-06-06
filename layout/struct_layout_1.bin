@@ -1,0 +1,37 @@
+
+ComplexStructð
+a 2char
+b 2	short int
+c 2int
+d 2long int
+e	 2float
+f
+ 2double
+g  2_Bool#
+str! 2(22char[50]:
+ 2char$
+numbersT (2int[5]:	 2intx
+teamh `(2Employee[3]:  2Employee:
+id 2int:$
+name (2char[20]:
+ 2char:
+salary
+ 2doubleb
+nested_structÈ (2anonymousStruct[2]: 2anonymousStruct:
+x 2int:
+y 2charh
+leaderØ 2
+Employee *:
+id 2int:$
+name (2char[20]:
+ 2char:
+salary
+ 2double
+dynamicArrayà 2int *r
+
+data_unionè 2anonymous_union:
+u_int 2int:
+u_double
+ 2double:"
+u_str (2char[8]:
+ 2char

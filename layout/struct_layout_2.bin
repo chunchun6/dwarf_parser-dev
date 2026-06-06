@@ -1,0 +1,7 @@
+
+Employee 
+id 2int$
+name (2char[20]:
+ 2char
+salary
+ 2double

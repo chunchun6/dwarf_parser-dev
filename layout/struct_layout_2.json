@@ -1,0 +1,43 @@
+{
+ "struct_name": "Employee",
+ "struct_size": 32,
+ "fields": [
+  {
+   "name": "id",
+   "type": 3,
+   "offset": 0,
+   "size": 4,
+   "array_length": 0,
+   "type_name": "int",
+   "nested_fields": []
+  },
+  {
+   "name": "name",
+   "type": 13,
+   "offset": 4,
+   "size": 20,
+   "array_length": 20,
+   "type_name": "char[20]",
+   "nested_fields": [
+    {
+     "name": "",
+     "type": 11,
+     "offset": 0,
+     "size": 1,
+     "array_length": 0,
+     "type_name": "char",
+     "nested_fields": []
+    }
+   ]
+  },
+  {
+   "name": "salary",
+   "type": 10,
+   "offset": 24,
+   "size": 8,
+   "array_length": 0,
+   "type_name": "double",
+   "nested_fields": []
+  }
+ ]
+}

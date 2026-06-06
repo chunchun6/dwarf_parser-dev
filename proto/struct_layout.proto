@@ -1,0 +1,42 @@
+syntax = "proto3";
+
+package struct_layout;
+
+// 基础数据类型
+enum FieldType {
+    UNKNOWN = 0;
+    INT8 = 1;
+    INT16 = 2;
+    INT32 = 3;
+    INT64 = 4;
+    UINT8 = 5;
+    UINT16 = 6;
+    UINT32 = 7;
+    UINT64 = 8;
+    FLOAT = 9;
+    DOUBLE = 10;
+    CHAR = 11;
+    STRUCT = 12;  // 代表嵌套结构体
+    ARRAY = 13;   // 代表数组
+    POINTER = 14; // 指针类型
+    BOOL = 15;
+    UNION = 16;
+}
+
+// 表示结构体的单个字段
+message StructField {
+    string name = 1;         // 字段名称
+    FieldType type = 2;      // 字段类型
+    uint32 offset = 3;       // 字段在结构体中的偏移量（单位：字节）
+    uint32 size = 4;         // 字段占用的字节数
+    uint32 array_length = 5; // 数组长度（如果是数组类型）
+    string type_name = 6;    // 具体类型名称（用于结构体、枚举等）
+    repeated StructField nested_fields = 7; // 如果是嵌套结构体，则包含子字段
+}
+
+// 结构体的完整描述
+message StructLayout {
+    string struct_name = 1;              // 结构体名称
+    uint32 struct_size = 2;              // 结构体大小（字节）
+    repeated StructField fields = 3;     // 结构体字段列表
+}
